@@ -14,7 +14,9 @@
             --border-strong: #cccccc;
         }
 
-        * {
+        *,
+        *::before,
+        *::after {
             box-sizing: border-box;
         }
 
@@ -52,19 +54,13 @@
             background: var(--surface);
         }
 
-        .holon-elias {
+        .holon-unity {
             border-color: var(--border-strong);
         }
 
-        .holon-nora,
-        .holon-power {
+        .holon-wholeness {
             margin-top: 16px;
             background: var(--bg);
-        }
-
-        .holon-power {
-            grid-column: 1 / -1;
-            margin-top: 0;
         }
 
         .row-header {
@@ -81,14 +77,9 @@
             gap: 8px;
         }
 
-        .name {
+        .value {
             font-weight: 600;
             font-size: 16px;
-        }
-
-        .value {
-            font-size: 12px;
-            color: var(--muted);
             letter-spacing: 0.04em;
             text-transform: uppercase;
         }
@@ -121,39 +112,6 @@
 
         .site {
             font-weight: 500;
-        }
-
-        /* Grids */
-        .grid-perspectives {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 12px;
-            margin-top: 16px;
-        }
-
-        .grid-inner {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
-            margin-top: 14px;
-        }
-
-        .node {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 6px;
-            padding: 14px 16px;
-            display: flex;
-            flex-direction: column;
-            gap: 6px;
-        }
-
-        .node-links {
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 2px;
-            font-size: 13px;
         }
 
         /* Footer */
@@ -193,8 +151,6 @@
             .holon {
                 padding: 16px;
             }
-            .grid-perspectives,
-            .grid-inner,
             footer {
                 grid-template-columns: 1fr;
             }
@@ -208,103 +164,27 @@
             <h1>Encultura</h1>
         </header>
 
-        <!-- Elias (Unity) -->
-        <section class="holon holon-elias" aria-label="Elias">
+        <!-- Unity -->
+        <section class="holon holon-unity" aria-label="Unity">
             <div class="row-header">
                 <div class="identity">
-                    <span class="name">Elias</span>
                     <span class="value">Unity</span>
                 </div>
                 <div class="links">
-                    <a class="email" href="mailto:elias@encultura.org">elias@encultura.org</a>
-                    <a class="site" href="https://encultura.org/elias" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
+                    <a class="email" href="mailto:abhinavagupta@encultura.org">abhinavagupta@encultura.org</a>
+                    <a class="site" href="https://encultura.org/unity" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
                 </div>
             </div>
 
-            <!-- Nora (Wholeness) -->
-            <div class="holon holon-nora" aria-label="Nora">
+            <!-- Wholeness -->
+            <div class="holon holon-wholeness" aria-label="Wholeness">
                 <div class="row-header">
                     <div class="identity">
-                        <span class="name">Nora</span>
                         <span class="value">Wholeness</span>
                     </div>
                     <div class="links">
-                        <a class="email" href="mailto:nora@encultura.org">nora@encultura.org</a>
-                        <a class="site" href="https://encultura.org/nora" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
-                    </div>
-                </div>
-
-                <!-- Perspectives inside Nora -->
-                <div class="grid-perspectives">
-                    <div class="node">
-                        <div class="identity">
-                            <span class="name">Conrad</span>
-                            <span class="value">Harmony</span>
-                        </div>
-                        <div class="node-links">
-                            <a class="email" href="mailto:conrad@encultura.org">conrad@encultura.org</a>
-                            <a class="site" href="https://encultura.org/conrad" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
-                        </div>
-                    </div>
-
-                    <div class="node">
-                        <div class="identity">
-                            <span class="name">Ulric</span>
-                            <span class="value">Achievement</span>
-                        </div>
-                        <div class="node-links">
-                            <a class="email" href="mailto:ulric@encultura.org">ulric@encultura.org</a>
-                            <a class="site" href="https://encultura.org/ulric" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
-                        </div>
-                    </div>
-
-                    <div class="node">
-                        <div class="identity">
-                            <span class="name">Lena</span>
-                            <span class="value">Love</span>
-                        </div>
-                        <div class="node-links">
-                            <a class="email" href="mailto:lena@encultura.org">lena@encultura.org</a>
-                            <a class="site" href="https://encultura.org/lena" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
-                        </div>
-                    </div>
-
-                    <!-- Thora (Power) enclosing Urs & Rosa -->
-                    <div class="holon holon-power" aria-label="Thora">
-                        <div class="row-header">
-                            <div class="identity">
-                                <span class="name">Datrie</span>
-                                <span class="value">Power</span>
-                            </div>
-                            <div class="links">
-                                <a class="email" href="mailto:datrie@encultura.org">datrie@encultura.org</a>
-                                <a class="site" href="https://encultura.org/thora" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
-                            </div>
-                        </div>
-
-                        <div class="grid-inner">
-                            <div class="node">
-                                <div class="identity">
-                                    <span class="name">Urs</span>
-                                    <span class="value">Sex</span>
-                                </div>
-                                <div class="node-links">
-                                    <a class="email" href="mailto:urs@encultura.org">urs@encultura.org</a>
-                                    <a class="site" href="https://encultura.org/urs" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
-                                </div>
-                            </div>
-
-                            <div class="node">
-                                <div class="identity">
-                                    <span class="name">Rosa</span>
-                                    <span class="value">Food</span>
-                                </div>
-                                <div class="node-links">
-                                    <a class="email" href="mailto:rosa@encultura.org">rosa@encultura.org</a>
-                                    <a class="site" href="https://encultura.org/rosa" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
-                                </div>
-                            </div>
-                        </div>
+                        <a class="email" href="mailto:zarathustra@encultura.org">zarathustra@encultura.org</a>
+                        <a class="site" href="https://encultura.org/wholeness" target="_blank" rel="noopener noreferrer">Website &nearr;</a>
                     </div>
                 </div>
             </div>
